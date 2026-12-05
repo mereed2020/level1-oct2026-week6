@@ -1,2 +1,8 @@
+# Local machine files and optional tooling output
 .DS_Store
-thumbs.db
+Thumbs.db
+node_modules/
+.build/
+.env
+.env.*
+# Keep required HTML/CSS/JS, README.md, and TESTS.md files tracked.

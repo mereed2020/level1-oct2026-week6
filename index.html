@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Level 1 — Week 6</title>
+  <style>
+    body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 48rem; margin: auto; padding: 1.25rem; }
+    a { color: #164aa0; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid #a64b00; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <header><h1>Level 1 — Week 6</h1></header>
+  <main>
+    <p>Browser forms, collections, and a fictional workshop finder.</p>
+    <nav aria-label="Week 6 work">
+      <ul>
+        <li><a href="daily-exercises/index.html">Assignment 1: Daily exercises</a></li>
+        <li><a href="mini-project/index.html">Assignment 2: Workshop finder</a></li>
+      </ul>
+    </nav>
+
+    <form id="welcome-form">
+      <label for="nickname-input">Fictional nickname</label>
+      <input id="nickname-input" type="text" autocomplete="off">
+      <button type="submit">Show welcome</button>
+    </form>
+    <p id="welcome-message" aria-live="polite">Enter a fictional nickname.</p>
+
+    <p>The exercise pages begin as incomplete starters. Complete and test them before submission.</p>
+  </main>
+  <footer><p>Use fictional content only.</p></footer>
+
+  <script src="./script.js" defer type="text/javascript"></script>
+</body>
+</html>
