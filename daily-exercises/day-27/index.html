@@ -3,16 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 27 — incomplete starter</title>
+  <title>This is a Starting title for Day 27</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header><h1>Day 27 — TODO: your own title</h1></header>
+  <header class="page-header">
+    <p class="eyebrow">Some type of Hub</p>
+    <h1>Display a list of activities</h1>
+    <p>Keep the list in an array, then build the visible items from that data.</p>
+  </header>
   <main>
-    <p>Incomplete starter. Follow this folder's README and complete its test record.</p>
+    <button type="button" id="add-activity">Add Activity</button>
+    <section class="card">
+      <h2 id="activities-title">Activities to look at</h2>
+      <p id="show-status" aria-live="polite"></p>
+      <ul id="activity-list"></ul>
+    </section>
     <!-- TODO: build the required semantic content and accessible controls/results. -->
   </main>
-  <footer><p><a href="../index.html">Back to daily exercises</a></p></footer>
+  <footer>
+    <p>This is just a footer</p>
+  </footer>
 </body>
 </html>

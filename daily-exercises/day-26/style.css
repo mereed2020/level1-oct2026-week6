@@ -1,3 +1,11 @@
 /* Day 26 TODO: add readable spacing, wrapping, and responsive layout. */
+body {
+    background-color: black;
+    color: green;
+    font-size: 22px;
+}
 /* TODO: give keyboard focus a clearly visible style. */
 /* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
+.bluepara{
+    color: blue;
+}
