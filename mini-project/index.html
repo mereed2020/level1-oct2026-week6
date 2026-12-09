@@ -3,16 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Workshop finder — incomplete starter</title>
+  <title>This is my Miniproject Title</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header><h1>TODO: your fictional workshop finder</h1></header>
+  <header class="page-header">
+    <p class="eyebrow">Miniprject hub</p>
+    <h1>Form to fill out</h1>
+    <p>This is a Fillable Form to fill out and process a list.</p>
+  </header>
   <main>
-    <p>Incomplete starter. Follow this folder's README to plan, build, test, and publish your own app.</p>
-    <!-- TODO: labeled search form, result container, polite status, and useful instructions. -->
+    <form id="form-a">
+
+        <label for="firstname">First Name:</label><br>
+        <input type="text" id="firstName" name=""firstName" required>
+        <br><br>
+
+        <label for="todaydate">Today's Date:</label><br>
+        <input type="date" id="todaysdate" name=""todaysdate" required>
+        <br><br>
+
+        <label for="favoritecolor">Favorite Color:</label><br>
+        <input type="text" id="favoritecolor" name="favoritecolor"" required>
+        <br><br>
+
+    </form>
+    
+    <button type="Submit" id="show-results">Show Results</button>
+    <section class="card">
+      <h2 id="Results">Results</h2>
+      <p id="show-info" aria-live="polite"></p>
+      <ol id="info-list"></ol>
+    </section>
+
+
+    <p id="show-results"></p>
+    
+    <!-- TODO: build the required semantic content and accessible controls/results. -->
   </main>
-  <footer><p><a href="../index.html">Back to Week 6</a></p></footer>
+  <footer>
+    <p>This is just a footer</p>
+  </footer>
 </body>
 </html>

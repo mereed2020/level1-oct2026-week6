@@ -1,3 +1,89 @@
-/* TODO: give your own workshop finder a readable responsive layout. */
-/* TODO: visibly style keyboard focus; keep labels and status readable. */
-/* Check 320 px and 1280 px; do not hide overflow to conceal layout problems. */
+/* Day 27 TODO: add readable spacing, wrapping, and responsive layout. */
+body{
+    margin: 0;
+    background-color: black;
+    color: green;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+.page-header,
+main,
+footer {
+  width: 100%;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.eyebrow {
+  color: #075f58;
+  font-weight: bold;
+}
+
+h1,
+h2 {
+  line-height: 1.2;
+}
+
+.card {
+  min-width: 0;
+  padding: 1.25rem;
+  margin-top: 20px;
+  border: 1px solid #f2ff00;
+  border-radius: 1.5rem;
+  background: #9db0d2;
+}
+
+form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+input,
+button {
+  max-width: 100%;
+  font: inherit;
+}
+
+input {
+  width: 100%;
+  min-width: 0;
+  padding: 0.65rem;
+  border: 2px solid #607889;
+  border-radius: 0.3rem;
+}
+
+button {
+  justify-self: start;
+  padding: 0.7rem 1rem;
+  border: 2px solid #075f58;
+  border-radius: 0.35rem;
+  background: #d0123e;
+  color: #e9f909;
+  cursor: pointer;
+}
+
+a {
+  color: #075f58;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #9b3b00;
+  outline-offset: 4px;
+}
+
+li {
+  margin-block: 0.5rem;
+  overflow-wrap: anywhere;
+}
+/* TODO: give keyboard focus a clearly visible style. */
+/* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
+
+form{
+  width: 35%;
+
+}
