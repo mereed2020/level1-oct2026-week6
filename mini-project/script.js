@@ -12,13 +12,13 @@ function handleSubmit(event) {
 // This is to prevent default form event
 
     event.preventDefault();
-console.log(firstName)
+console.log(firstName.value)
 // Collect the information
 
-const infoList = [
-  "First Name: " + firstName,
-  "Today's Date: " + todaysDate,
-  "Favorite Color: " + favoriteColor,
+const items = [
+  "First Name: " + firstName.value,
+  "Today's Date: " + todaysDate.value,
+  "Favorite Color: " + favoriteColor.value,
 ];
 
 
@@ -30,7 +30,7 @@ formA.addEventListener("submit", handleSubmit);
 
 function displayInfo(items) {
 
-    displayInfo.replaceChildren();
+    infoList.replaceChildren();
 
     // Create each list item and display it
     for (const item of items) {
@@ -39,7 +39,7 @@ function displayInfo(items) {
 
         listItem.textContent = item;
 
-        displayInfo.append(listItem);
+        infoList.append(listItem);
     }
     // result message 
     showInfo.textContent = "Here is what you typed:";
