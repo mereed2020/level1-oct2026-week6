@@ -6,41 +6,38 @@ const favoriteColor = document.getElementById("favorite-color");
 const formA = document.getElementById("form-a");
 const infoList = document.getElementById("info-list");
 const showInfo = document.getElementById("show-info");
-// console.log(firstName,todaysDate,favoriteColor,formA,infoList,showInfo);
 
 function handleSubmit(event) {
-// This is to prevent default form event
+  // This is to prevent default form event
 
-    event.preventDefault();
-console.log(firstName.value)
-// Collect the information
+  event.preventDefault();
+  // Collect the information
+  const items = [
+    "First Name: " + firstName.value,
+    "Today's Date: " + todaysDate.value,
+    "Favorite Color: " + favoriteColor.value,
+  ];
+ console.log(items)
 
-const items = [
-  "First Name: " + firstName.value,
-  "Today's Date: " + todaysDate.value,
-  "Favorite Color: " + favoriteColor.value,
-];
-
-
-// Displaying the information
-displayInfo(items);
-  }
+  // Displaying the information
+  displayInfo(items);
+}
 
 formA.addEventListener("submit", handleSubmit);
 
 function displayInfo(items) {
 
-    infoList.replaceChildren();
+  infoList.replaceChildren();
 
-    // Create each list item and display it
-    for (const item of items) {
+  // Create each list item and display it
+  for (const item of items) {
 
-        const listItem = document.createElement("li");
+    const listItem = document.createElement("li");
 
-        listItem.textContent = item;
+    listItem.textContent = item;
 
-        infoList.append(listItem);
-    }
-    // result message 
-    showInfo.textContent = "Here is what you typed:";
+    infoList.append(listItem);
+  }
+  // result message 
+  showInfo.textContent = "Here is what you typed:";
 }
