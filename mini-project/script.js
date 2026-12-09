@@ -1,22 +1,46 @@
-const firstName = document.getElementById("firstname");
-const todaysDate = document.getElementById("todaysdate");
-const favoriteColor = document.getElementById("favoritecolor");
+// This is the forms valuables
+const firstName = document.getElementById("first-name");
+const todaysDate = document.getElementById("todays-date");
+const favoriteColor = document.getElementById("favorite-color");
+// This is Section valuables Results
 const formA = document.getElementById("form-a");
-const showResults = ["First Name", "Today's Date", "Favorite Color"];
+const infoList = document.getElementById("info-list");
+const showInfo = document.getElementById("show-info");
+// console.log(firstName,todaysDate,favoriteColor,formA,infoList,showInfo);
 
- 
-  function handleSubmit(event) {
-    // this is to prevent default form event
-             event.preventDefault();
+function handleSubmit(event) {
+// This is to prevent default form event
 
+    event.preventDefault();
+console.log(firstName)
+// Collect the information
+
+const infoList = [
+  "First Name: " + firstName,
+  "Today's Date: " + todaysDate,
+  "Favorite Color: " + favoriteColor,
+];
+
+
+// Displaying the information
+displayInfo(items);
   }
-  formA.addEventListener("submit", handleSubmit);
 
-  function displayInfo(Info) {
-  Infolist.replaceChildren();
-// TODO: create each list item, set textContent, append it, and update the count.
-for(const title of activityTitles) {
-    const listinfo = document.createElement("li");
-    listInfo.textContent = Info;
-    InfoList.append(listitem);
-  }
+formA.addEventListener("submit", handleSubmit);
+
+function displayInfo(items) {
+
+    displayInfo.replaceChildren();
+
+    // Create each list item and display it
+    for (const item of items) {
+
+        const listItem = document.createElement("li");
+
+        listItem.textContent = item;
+
+        displayInfo.append(listItem);
+    }
+    // result message 
+    showInfo.textContent = "Here is what you typed:";
+}
