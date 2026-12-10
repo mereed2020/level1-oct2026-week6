@@ -1,18 +1,35 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 29 — incomplete starter</title>
+  <title>This is another long day on 28</title>
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
+
 <body>
-  <header><h1>Day 29 — TODO: your own title</h1></header>
+  <header>
+    <h1>This project was from 28 but now its 29.</h1>
+  </header>
   <main>
-    <p>Incomplete starter. Follow this folder's README and complete its test record.</p>
+    <section class="card" aria-labelledby="finder-title">
+      <h2 id="finder-title">Search by title</h2>
+      <form id="search-form">
+        <label for="search-input">Title contains</label>
+        <input id="search-input" type="text">
+        <button type="submit">Search</button>
+      </form>
+      <p id="search-help">Leave the search empty to show every title</p>
+      <p id="result-status" aria-live="polite"></p>
+      <ul id="activity-list"></ul>
+    </section>
     <!-- TODO: build the required semantic content and accessible controls/results. -->
   </main>
-  <footer><p><a href="../index.html">Back to daily exercises</a></p></footer>
+  <footer>
+    <p>All Titles, names and locations are just made up for classroom material.</p>
+  </footer>
+  <script src="script.js" defer></script>
 </body>
+
 </html>
