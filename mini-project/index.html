@@ -1,46 +1,87 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>This is my Miniproject Title</title>
+
+  <title>This is my Miniproject Name Database</title>
+
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
+
 <body>
+
   <header class="page-header">
-    <p class="eyebrow">Miniprject hub</p>
-    <h1>Form to fill out</h1>
-    <p>This is a Fillable Form to fill out and process a list.</p>
+    <p class="eyebrow">mini hub</p>
+    <h1>Name Database</h1>
+    <p>Add names, dates, and favorite colors to your database.</p>
   </header>
+
   <main>
-    <form id="form-a">
 
-        <label for="first-name">First Name:</label><br>
-        <input type="text" id="first-name" name="first-name" required>
-        <br><br>
+    <section class="card form-card">
 
-        <label for="todays-date">Today's Date:</label><br>
-        <input type="date" id="todays-date" name="todays-date" required>
-        <br><br>
+      <h2>Add a New Person</h2>
+      <p class="section-description">
+        Enter the information below to add someone to the list.
+      </p>
 
-        <label for="favorite-color">Favorite Color:</label><br>
-        <input type="text" id="favorite-color" name="favorite-color" required>
-        <br><br>
-        
-        <button type="submit" id="show-results">Show Results</button>
-    </form>
-    
-    <section class="card">
-      <h2 id="results">Results</h2>
-      <p id="show-info" aria-live="polite"></p>
-      <ul id="info-list"></ul>
+      <form id="form-a">
+
+        <div class="form-group">
+          <label for="first-name">First Name:</label>
+          <input type="text" id="first-name" name="first-name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="todays-date">Date:</label>
+          <input type="date" id="todays-date" name="todays-date" required>
+        </div>
+
+        <div class="form-group">
+          <label for="favorite-color">Favorite Color:</label>
+          <input type="text" id="favorite-color" name="favorite-color" required>
+        </div>
+
+        <button type="submit" id="show-results">Add to Database</button>
+
+      </form>
+
+      <p id="form-message" aria-live="polite"></p>
+
     </section>
-    
-    <!-- TODO: build the required semantic content and accessible controls/results. -->
+
+    <section class="card results-card">
+
+      <div class="results-header">
+        <div>
+          <h2>Saved Names</h2>
+          <p class="section-description">
+            Search and manage your saved information.
+          </p>
+        </div>
+
+        <p id="results-count">0 Records</p>
+      </div>
+
+      <div class="search-group">
+        <label for="search-input">Search Database:</label>
+
+        <input type="search" id="search-input" placeholder="Search by name or favorite color">
+      </div>
+
+      <ul id="info-list"></ul>
+
+      <p id="show-info" aria-live="polite"></p>
+
+    </section>
+
   </main>
+
   <footer>
-    <p>My foot goes here.</p>
+    <p>Name Database Mini Project</p>
   </footer>
+  <script src="script.js" defer></script>
 </body>
 </html>

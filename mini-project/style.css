@@ -1,89 +1,180 @@
-/* Day 27 TODO: add readable spacing, wrapping, and responsive layout. */
-body{
-    margin: 0;
-    background-color: black;
-    color: green;
-    font-family: Arial, sans-serif;
-    font-size: 22px;
-    line-height: 1.6;
+body {
+  margin: 0;
+  background-color: #edf2f7;
+  color: #263548;
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
 }
 
-.page-header,
-main,
-footer {
-  width: 100%;
-  max-width: 64rem;
-  margin: 0 auto;
-  padding: 1rem;
+.page-header {
+  text-align: center;
+  background-color: #243b55;
+  color: white;
+}
+
+.page-header h1 {
+  margin: 4.8px 0;
+  font-size: 32px;
+  color: red;
+}
+
+.page-header p {
+  margin: 0;
 }
 
 .eyebrow {
-  color: #075f58;
+  color: #9ec5e8;
+  font-size: 14px;
   font-weight: bold;
 }
 
-h1,
-h2 {
-  line-height: 1.2;
+main {
+  width: 100%;
+  max-width: 850px;
+  margin: 2rem auto;
+  padding: 16px;
 }
 
 .card {
-  min-width: 0;
-  padding: 1.25rem;
-  margin-top: 20px;
-  border: 1px solid #f2ff00;
-  border-radius: 1.5rem;
-  background: #9db0d2;
+  background-color: white;
+  padding: 28px;
+  margin-bottom: 1.5rem;
+  border: 1px solid #d9e2ec;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(30, 50, 70, 0.07);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #243b55;
+}
+
+.section-description {
+  color: #718096;
+  font-size: 16px;
 }
 
 form {
   display: grid;
-  gap: 0.75rem;
+  gap: 18px;
+  width: 100%;
 }
 
-input,
-button {
-  max-width: 100%;
-  font: inherit;
+.form-group,
+.search-group {
+  display: grid;
+  gap: 6px;
+}
+
+label {
+  font-weight: bold;
+  color: #34495e;
 }
 
 input {
   width: 100%;
-  min-width: 0;
-  padding: 0.65rem;
-  border: 2px solid #607889;
-  border-radius: 0.3rem;
+  min-width: 0;0.5
+  padding: 14px;
+  border: 1px solid #bdcbd9;
+  border-radius: 8px;
+  background-color: #f9fbfd;
+  color: #263548;
+  font: inherit;
+}
+
+input:focus {
+  outline: 3px solid #b9d9f5;
+  border-color: #357ab7;
 }
 
 button {
   justify-self: start;
-  padding: 0.7rem 1rem;
-  border: 2px solid #075f58;
-  border-radius: 0.35rem;
-  background: #d0123e;
-  color: #e9f909;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: #357ab7;
+  color: white;
+  font: inherit;
+  font-weight: bold;
   cursor: pointer;
+  transition: background-color 0.2s;
 }
 
-a {
-  color: #075f58;
+button:hover {
+  background-color: #245b8c;
 }
 
-a:focus-visible,
-button:focus-visible,
-input:focus-visible {
-  outline: 3px solid #9b3b00;
-  outline-offset: 4px;
+button:focus-visible {
+  outline: 3px solid #f0b429;
+  outline-offset: 3px;
 }
 
-li {
-  margin-block: 0.5rem;
-  overflow-wrap: anywhere;
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
 }
-/* TODO: give keyboard focus a clearly visible style. */
-/* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
 
-form{
-  width: 35%;
+#results-count {
+  padding: 6px 12px;
+  border-radius: 20px;
+  background-color: #e2eef9;
+  color: #245b8c;
+  font-weight: bold;
+  font-size: 14px;
+}
 
+.search-group {
+  margin: 22px 0;
+}
+
+#info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#info-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 16px;
+  margin-bottom: 12px;
+  background-color: #f4f7fa;
+  border: 1px solid #e1e8ef;
+  border-radius: 8px;
+}
+
+.person-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.person-info strong {
+  display: block;
+  color: #243b55;
+  font-size: 1.05rem;
+}
+
+.person-info span {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+#show-info,
+#form-message {
+  color: #52677d;
+  font-size: 0.9rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #718096;
+  font-size: 0.9rem;
 }
