@@ -3,7 +3,7 @@ body {
   background-color: #edf2f7;
   color: #263548;
   font-family: Arial, sans-serif;
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.6;
 }
 
@@ -74,7 +74,7 @@ label {
 
 input {
   width: 100%;
-  min-width: 0;0.5
+  min-width: 0.5;
   padding: 14px;
   border: 1px solid #bdcbd9;
   border-radius: 8px;

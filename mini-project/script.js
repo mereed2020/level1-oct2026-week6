@@ -1,14 +1,3 @@
-
-// Today's Date Code from Googling code from AI.
-//const today = new Date();
-
-//todaysDate.value =
-//    today.getFullYear() + "-" +
-//    String(today.getMonth() + 1).padStart(2, "0") + "-" +
-//    String(today.getDate()).padStart(2, "0");
-
-// Form Variables
-
 const formA = document.getElementById("form-a");
 
 const firstName = document.getElementById("first-name");
