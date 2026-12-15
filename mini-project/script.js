@@ -1,3 +1,5 @@
+// Form Variables
+
 const formA = document.getElementById("form-a");
 
 const firstName = document.getElementById("first-name");
