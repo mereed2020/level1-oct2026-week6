@@ -10,6 +10,7 @@ const showInfo = document.getElementById("show-info");
 function handleSubmit(event) {
   // This is to prevent default form event
 
+  
   event.preventDefault();
   // Collect the information
   const items = [
@@ -17,7 +18,8 @@ function handleSubmit(event) {
     "Today's Date: " + todaysDate.value,
     "Favorite Color: " + favoriteColor.value,
   ];
- console.log(items)
+  // for debugging information to make sure everything is in working order.
+  console.log(items)
 
   // Displaying the information
   displayInfo(items);
