@@ -71,12 +71,12 @@ function renderNamelist(items) {
 
 }
 
-// Add to database code
 
+// prevent Default keeps errors from happening from browser reloading
 function handleSubmit(event) {
-
     event.preventDefault();
-
+    
+// Add to database code
     const newPerson = {
 
         name: firstName.value.trim(),
@@ -147,6 +147,7 @@ function handleSearch() {
     renderNamelist(matches);
 
 }
+
 
 // Event Listeners
 
